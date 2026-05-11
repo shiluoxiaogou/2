@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>补光灯 - Beauty Light</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="hint">将脸部对准相框，使用屏幕反光进行补光</div>
+        
+        <!-- 全屏按钮 -->
+        <button class="fullscreen-btn" id="fullscreenBtn" aria-label="切换全屏">⛶</button>
+        
+        <!-- 相框 -->
+        <div class="frame" id="frame">
+            <div class="corner top-left"></div>
+            <div class="corner top-right"></div>
+            <div class="corner bottom-left"></div>
+            <div class="corner bottom-right"></div>
+        </div>
+        
+        <!-- 控制面板 -->
+        <div class="controls fade-in">
+            <!-- 颜色选择 -->
+            <div class="color-section">
+                <span class="color-label">颜色</span>
+                <div class="color-picker-wrapper">
+                    <div class="color-picker">
+                        <input type="color" id="colorPicker" value="#ffc0cb" aria-label="选择颜色">
+                    </div>
+                </div>
+                <div class="preset-colors" id="presetColors">
+                    <div class="preset-color active" style="background: #ffc0cb;" data-color="#ffc0cb"></div>
+                    <div class="preset-color" style="background: #ffe4e1;" data-color="#ffe4e1"></div>
+                    <div class="preset-color" style="background: #fff5ee;" data-color="#fff5ee"></div>
+                    <div class="preset-color" style="background: #fffacd;" data-color="#fffacd"></div>
+                    <div class="preset-color" style="background: #f0fff0;" data-color="#f0fff0"></div>
+                    <div class="preset-color" style="background: #e6e6fa;" data-color="#e6e6fa"></div>
+                    <div class="preset-color" style="background: #fff0f5;" data-color="#fff0f5"></div>
+                    <div class="preset-color" style="background: #fff8dc;" data-color="#fff8dc"></div>
+                </div>
+            </div>
+            
+            <!-- 亮度控制 -->
+            <div class="brightness-section">
+                <span class="brightness-label">亮度</span>
+                <div class="brightness-slider-wrapper">
+                    <input type="range" class="brightness-slider" id="brightnessSlider" min="10" max="100" value="80" aria-label="调整亮度">
+                </div>
+                <span class="brightness-value" id="brightnessValue">80%</span>
+            </div>
+            
+            <!-- 开关按钮 -->
+            <div class="switch-section">
+                <button class="toggle-btn active" id="toggleBtn" aria-label="开关补光">关闭补光</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
